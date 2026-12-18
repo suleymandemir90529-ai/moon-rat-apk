@@ -21,10 +21,10 @@ jobs:
             libncurses5-dev libncursesw5-dev cmake \
             libffi-dev libssl-dev automake libltdl-dev libltdl7
 
-      - name: Install Buildozer
+      - name: Install Buildozer + Cython 3
         run: |
           pip install --upgrade pip wheel setuptools
-          pip install "cython==0.29.33" "buildozer==1.4.0"
+          pip install "cython>=3.0.0" buildozer==1.5.0
 
       - name: Build APK
         run: |
